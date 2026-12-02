@@ -1,5 +1,5 @@
 ---
-title: "Ghost Recon Wildlands: Accuracy"
+title: "Ghost Recon Wildlands: Accuracy on Pachamama"
 ---
 
 
