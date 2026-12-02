@@ -5,7 +5,7 @@
 title: "The Historical and Cultural Accuracy of Pachamama in Ghost Recon Wildlands"
 description: ""
 url: "https://marlon-castro3.github.io"
-baseurl: "/my-telar-site"
+baseurl: "/ghost-recon-wildlands"
 author: "Marlon-Castro3"
 email: ""
 telar_theme: "trama"
@@ -41,7 +41,7 @@ collection_interface:
 # Story Protection (optional)
 # Stories with protected=yes in project.csv will be encrypted.
 # Viewers need this key to unlock protected stories.
-story_key: "test"
+story_key: ""
 
 # Google Sheets Integration (optional)
 # Manage content via Google Sheets instead of editing CSV files directly.
